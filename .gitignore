@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/*.log
+data/uploads/*
+data/reports/*
+!data/uploads/.gitkeep
+!data/reports/.gitkeep
